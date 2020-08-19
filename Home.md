@@ -14,8 +14,13 @@ El objetivo de esta aplicación es crear una plataforma que le permita a los usu
 
 # Roles
 Lider: Sebastian 
+
 Calidad: Leo 
+
 Configuración:  Jorge 
+
 Desarrollo:  Daniel 
+
 Arquitectura: Erika 
+
 Diseño: Arturo 
