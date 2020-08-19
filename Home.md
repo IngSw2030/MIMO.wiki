@@ -28,3 +28,6 @@ Diseño: Arturo
 # Perfil de los integrantes del equipo
 ## Juan Sebastián Angarita
 Mi nombre es Juan Sebastián Angarita Torres, tengo 21 años, me encuentro en octavo semestre de ingeniería de sistemas y espero completar los énfasis en Construcción de software e Inteligencia artificial. A nivel de ingeniería me gusta programar apps móviles o web, aprender nuevas tecnologías y todo lo relacionado con las matemáticas y sus aplicaciones. En mi vida personal, por el lado de la música me gusta el rock (en especial rock en español), reggae  y metal. Por otro lado a nivel de películas, mi director favorito es Akira Kurosawa. Otros hobbies que tengo son la lectura, el patinaje, estudiar filosofía, jugar videojuegos con amigos y dormir. 
+
+## Erika Alejandra González
+Mi nombre es Erika Alejandra, tengo 20 años, soy estudiante de octavo semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, hago énfasis en Redes y Sistemas distribuidos, estudio sistemas debido a mi gusto por la programación en general y al diseño web, me apasiona aprender nuevos idiomas, una de mis mayores metas en convertirme en políglota, me gustan los osos perezosos y administro una cuenta en Instagram dando información sobre como ayudar a esta especie en peligro y muchas veces olvidada, en mis tiempos libres me gusta aprender nuevas cosas y hacer ejercicio en casa. 
