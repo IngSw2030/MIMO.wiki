@@ -27,8 +27,7 @@ Diseño: Arturo
 
 # Perfil de los integrantes del equipo
 ## Juan Sebastián Angarita
-![Juan Sebastián Angarita](https://scontent.fbog4-1.fna.fbcdn.net/v/t1.0-9/60724613_2168928363183588_3705916615867498496_o.jpg?_nc_cat=109&_nc_sid=09cbfe&_nc_eui2=AeEYbu2jEouBQ0unAuZ0z736fFjyzX-jMRN8WPLNf6MxE_7HnXqVSmRfueu5gPtqjUb5R6oCUfm1yXLUELoY2KmB&_nc_ohc=3H7pnaRJgsgAX8kSkJH&_nc_ht=scontent.fbog4-1.fna&oh=8efa8584a2ccf76df2b45799b059cfff&oe=5F6131F6)
-
+![](https://avatars1.githubusercontent.com/u/35939896?s=400&u=6e60059412355080ef9b0c32276136cb2663f32e&v=4)
 Mi nombre es Juan Sebastián Angarita Torres, tengo 21 años, me encuentro en octavo semestre de ingeniería de sistemas y espero completar los énfasis en Construcción de software e Inteligencia artificial. A nivel de ingeniería me gusta programar apps móviles o web, aprender nuevas tecnologías y todo lo relacionado con las matemáticas y sus aplicaciones. En mi vida personal, por el lado de la música me gusta el rock (en especial rock en español), reggae  y metal. Por otro lado a nivel de películas, mi director favorito es Akira Kurosawa. Otros hobbies que tengo son la lectura, el patinaje, estudiar filosofía, jugar videojuegos con amigos y dormir. 
 
 ## Erika Alejandra González
@@ -44,5 +43,5 @@ y proyectos independientes. Estoy interesado en aprender herrramientos para el d
 videojuagos como Unreal engine, Angular y React native.
 
 ## Daniel Esteban Tibaquira
-![](https://drive.google.com/file/d/1N-X3Mo5xJaiu6UzII8smEKuFfwnhjGV4/view?usp=sharing)
+![](https://avatars0.githubusercontent.com/u/39937982?s=400&u=375c8262e2d561309cbd5d1fab2de1b35dcbe238&v=4)
 Hola! Soy Daniel, curso octavo semestre de ingeniería de sistemas con énfasis en Sistemas de Información. Estoy acostumbrado a manejar grupos de trabajo pequeños, pero siempre estoy dispuesto a aceptar cualquier reto. Me apasiona el desarrollo de Software, la música (tengo capacidades en producción, mezcla y mástering), la lectura, cuidar de mis plantas y meditar. 
