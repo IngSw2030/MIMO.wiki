@@ -27,8 +27,8 @@ Diseño: Arturo
 
 # Perfil de los integrantes del equipo
 ## Juan Sebastián Angarita
-![](https://avatars1.githubusercontent.com/u/35939896?s=400&u=6e60059412355080ef9b0c32276136cb2663f32e&v=4)
 Mi nombre es Juan Sebastián Angarita Torres, tengo 21 años, me encuentro en octavo semestre de ingeniería de sistemas y espero completar los énfasis en Construcción de software e Inteligencia artificial. A nivel de ingeniería me gusta programar apps móviles o web, aprender nuevas tecnologías y todo lo relacionado con las matemáticas y sus aplicaciones. En mi vida personal, por el lado de la música me gusta el rock (en especial rock en español), reggae  y metal. Por otro lado a nivel de películas, mi director favorito es Akira Kurosawa. Otros hobbies que tengo son la lectura, el patinaje, estudiar filosofía, jugar videojuegos con amigos y dormir. 
+![Juan Sebastián Angarita](https://www.facebook.com/photo?fbid=2168928359850255&set=a.100892289987216)
 
 ## Erika Alejandra González
 
