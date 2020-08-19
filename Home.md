@@ -46,3 +46,9 @@ videojuagos como Unreal engine, Angular y React native.
 ![](https://avatars0.githubusercontent.com/u/39937982?s=400&u=375c8262e2d561309cbd5d1fab2de1b35dcbe238&v=4)
 
 ¡Hola! Soy Daniel tengo 20 años, curso octavo semestre de ingeniería de sistemas con énfasis en Sistemas de Información. Estoy acostumbrado a manejar grupos de trabajo pequeños, pero siempre estoy dispuesto a aceptar cualquier reto. Me apasiona el desarrollo de Software, la música (tengo capacidades en producción, mezcla y mástering), la lectura (mi escritor favorito es Hermann Hesse), cuidar de mis plantas, aprender idiomas (¡voy en el cuarto!) y meditar. 
+
+## Leonel Steven Londoño
+
+https://github.com/LeonelStevenLondono/assets/blob/master/leo.jpeg
+
+Mi nombre es Leonel Steven Londoño Londoño, tengo 20 años de edad,nací en Bogotá, estoy en 8 semestre de ingeniería de sistemas, con énfasis en redes y sistemas distribuidos y con complementaria en el departamento de lenguas. Me gusta mucho el deporte, los vídeo juegos y aprender cosas nuevas sobre el universo y física cuántica. Soy una persona que le gusta realizar sus trabajos con la mejor calidad posible.
