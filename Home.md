@@ -37,6 +37,9 @@ Mi nombre es Juan Sebastián Angarita Torres, tengo 21 años, me encuentro en oc
 Mi nombre es Erika Alejandra, tengo 20 años, soy estudiante de octavo semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, hago énfasis en Redes y Sistemas distribuidos, estudio sistemas debido a mi gusto por la programación en general y al diseño web, me apasiona aprender nuevos idiomas, una de mis mayores metas en convertirme en políglota, me gustan los osos perezosos y administro una cuenta en Instagram dando información sobre como ayudar a esta especie en peligro y muchas veces olvidada, en mis tiempos libres me gusta aprender nuevas cosas y hacer ejercicio en casa. 
 
 ## Julián Arturo Calle
+
+![A2D2](https://cdn.discordapp.com/attachments/691762871436312627/745732914938904604/53e7d6ad-1990-4b23-9ce3-1a54d85730c2.jpg)
+
 Mi nombre es Julián Arturo Calle, tengo 21 años, actualmente estoy cursando la carrera de ingenieria
 de sistemas y artes visuales. Actualmente trabajo como artista freelance para concept de videojuegos, peliculas
 y proyectos independientes. Estoy interesado en aprender herrramientos para el desarrollo de aplicaciones web y 
