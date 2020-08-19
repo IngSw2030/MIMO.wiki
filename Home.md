@@ -37,9 +37,6 @@ Mi nombre es Juan Sebastián Angarita Torres, tengo 21 años, me encuentro en oc
 Mi nombre es Erika Alejandra, tengo 20 años, soy estudiante de octavo semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, hago énfasis en Redes y Sistemas distribuidos, estudio sistemas debido a mi gusto por la programación en general y al diseño web, me apasiona aprender nuevos idiomas, una de mis mayores metas en convertirme en políglota, me gustan los osos perezosos y administro una cuenta en Instagram dando información sobre como ayudar a esta especie en peligro y muchas veces olvidada, en mis tiempos libres me gusta aprender nuevas cosas y hacer ejercicio en casa. 
 
 ## Julián Arturo Calle
-
-![A2D2](https://cdn.discordapp.com/attachments/691762871436312627/745732914938904604/53e7d6ad-1990-4b23-9ce3-1a54d85730c2.jpg)
-
 Mi nombre es Julián Arturo Calle, tengo 21 años, actualmente estoy cursando la carrera de ingenieria
 de sistemas y artes visuales. Actualmente trabajo como artista freelance para concept de videojuegos, peliculas
 y proyectos independientes. Estoy interesado en aprender herrramientos para el desarrollo de aplicaciones web y 
@@ -47,7 +44,5 @@ videojuagos como Unreal engine, Angular y React native.
 
 ## Daniel Esteban Tibaquira
 ![](https://avatars0.githubusercontent.com/u/39937982?s=400&u=375c8262e2d561309cbd5d1fab2de1b35dcbe238&v=4)
-Hola! Soy Daniel, curso octavo semestre de ingeniería de sistemas con énfasis en Sistemas de Información. Estoy acostumbrado a manejar grupos de trabajo pequeños, pero siempre estoy dispuesto a aceptar cualquier reto. Me apasiona el desarrollo de Software, la música (tengo capacidades en producción, mezcla y mástering), la lectura, cuidar de mis plantas y meditar. 
 
-## Jorge Rodrigo Salgado Tello
-Mi nombre es Jorge Salgado, tengo 25 años, soy estudiante de octavo semestre de de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Hago énfasis en Redes y Sistemas distribuidos. Estudio ingeniería en sistemas ya que anteriormente obtuve un Grado de Asociado en Communication y Publicidad, carrera que me pareció demasiado teórica y con pocas aplicaciones practicas. En mi tiempo libre, fuera de mi area de estudio,  hago mis deberes en la casa, juego videojuegos y juegos de mesa, leer libros de fantasia y dibujar.  
+¡Hola! Soy Daniel tengo 20 años, curso octavo semestre de ingeniería de sistemas con énfasis en Sistemas de Información. Estoy acostumbrado a manejar grupos de trabajo pequeños, pero siempre estoy dispuesto a aceptar cualquier reto. Me apasiona el desarrollo de Software, la música (tengo capacidades en producción, mezcla y mástering), la lectura (mi escritor favorito es Hermann Hesse), cuidar de mis plantas, aprender idiomas (¡voy en el cuarto!) y meditar. 
