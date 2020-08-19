@@ -13,17 +13,18 @@ El objetivo de esta aplicación es crear una plataforma que le permita a los usu
 4. Atención especializada para todo tipo de mascotas. 
 
 # Roles
-Lider: Sebastian 
+Lider: Sebastian Angarita
 
-Calidad: Leo 
+Calidad: Leonel Londoño
 
-Configuración:  Jorge 
+Configuración:  Jorge Salgado
 
-Desarrollo:  Daniel 
+Desarrollo:  Daniel Tibaquira
 
-Arquitectura: Erika 
+Arquitectura: Erika González
 
-Diseño: Arturo 
+Diseño: Arturo Calle
+
 
 # Perfil de los integrantes del equipo
 ## Juan Sebastián Angarita
